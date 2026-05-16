@@ -1,0 +1,11 @@
+
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 5;
+}
+.button:hover {
+    -fx-brightness: 0.9;
+}
+.table-view {
+    -fx-selection-bar: #3498db;
+}
